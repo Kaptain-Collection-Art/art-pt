@@ -1,5 +1,5 @@
 {
-  "tag": "v3",
+  "tag": "v4",
   "items": {
     "anime": {
       "discover-anime": {
@@ -12,6 +12,10 @@
           "hover": "gif"
         },
         "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
           "cover": "png",
           "hover": "gif"
         },
@@ -28,6 +32,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -69,6 +77,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -82,6 +94,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -123,6 +139,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -136,6 +156,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -177,6 +201,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -190,6 +218,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -231,6 +263,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -244,6 +280,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -285,6 +325,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -298,6 +342,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -341,6 +389,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -354,6 +406,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -395,6 +451,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -408,6 +468,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -449,6 +513,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -462,6 +530,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -503,6 +575,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -516,6 +592,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -557,6 +637,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -570,6 +654,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -611,6 +699,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -624,6 +716,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -665,6 +761,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -678,6 +778,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -719,6 +823,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -732,6 +840,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -773,6 +885,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -786,6 +902,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -827,6 +947,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -840,6 +964,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -881,6 +1009,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -894,6 +1026,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -935,6 +1071,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -948,6 +1088,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -991,6 +1135,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -1004,6 +1152,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -1045,6 +1197,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -1058,6 +1214,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -1099,6 +1259,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -1112,6 +1276,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -1153,6 +1321,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -1166,6 +1338,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -1207,6 +1383,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -1220,6 +1400,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -1261,6 +1445,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -1274,6 +1462,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -1315,6 +1507,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -1328,6 +1524,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -1369,6 +1569,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -1382,6 +1586,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -1425,6 +1633,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -1438,6 +1650,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -1479,6 +1695,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -1492,6 +1712,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -1533,6 +1757,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -1546,6 +1774,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -1587,6 +1819,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -1600,6 +1836,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -1641,6 +1881,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -1654,6 +1898,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -1695,6 +1943,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -1708,6 +1960,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -1749,6 +2005,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -1762,6 +2022,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -1805,6 +2069,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -1818,6 +2086,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -1859,6 +2131,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -1872,6 +2148,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -1913,6 +2193,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -1926,6 +2210,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -1967,6 +2255,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -1980,6 +2272,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -2021,6 +2317,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -2034,6 +2334,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -2075,6 +2379,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -2088,6 +2396,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -2129,6 +2441,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -2142,6 +2458,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -2185,6 +2505,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -2198,6 +2522,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -2239,6 +2567,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -2252,6 +2584,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -2293,6 +2629,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -2306,6 +2646,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -2347,6 +2691,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -2360,6 +2708,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -2401,6 +2753,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -2414,6 +2770,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -2455,6 +2815,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -2468,6 +2832,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -2509,6 +2877,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -2522,6 +2894,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -2563,6 +2939,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -2576,6 +2956,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -2617,6 +3001,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -2630,6 +3018,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -2671,6 +3063,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -2684,6 +3080,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -2725,6 +3125,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -2738,6 +3142,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -2781,6 +3189,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -2794,6 +3206,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -2835,6 +3251,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -2848,6 +3268,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -2889,6 +3313,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -2902,6 +3330,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -2943,6 +3375,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -2956,6 +3392,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -2997,6 +3437,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -3010,6 +3454,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -3051,6 +3499,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -3064,6 +3516,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -3105,6 +3561,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -3118,6 +3578,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -3159,6 +3623,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -3172,6 +3640,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -3213,6 +3685,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -3226,6 +3702,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -3267,6 +3747,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -3280,6 +3764,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -3321,6 +3809,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -3334,6 +3826,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -3375,6 +3871,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -3388,6 +3888,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -3429,6 +3933,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -3442,6 +3950,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -3483,6 +3995,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -3496,6 +4012,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -3537,6 +4057,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -3550,6 +4074,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -3591,6 +4119,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -3604,6 +4136,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -3645,6 +4181,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -3658,6 +4198,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -3699,6 +4243,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -3712,6 +4260,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -3753,6 +4305,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -3766,6 +4322,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -3807,6 +4367,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -3820,6 +4384,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -3861,6 +4429,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -3874,6 +4446,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -3915,6 +4491,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -3928,6 +4508,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -3969,6 +4553,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -3982,6 +4570,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -4023,6 +4615,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -4036,6 +4632,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -4077,6 +4677,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -4090,6 +4694,1874 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      }
+    },
+    "holidays": {
+      "autumn-and-fall": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "christmas": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "easter": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "fourth-of-july": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "halloween": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "new-years": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "summer-and-vacation": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "thanksgiving": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "valentines-day": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "winter-and-snow": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      }
+    },
+    "horror-vault": {
+      "80s-and-90s-vhs-horror": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "asian-and-j-horror": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "body-horror": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "classic-horror": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "creature-features": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "demonic-and-possession": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "discover-horror": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "folk-and-occult-horror": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "found-footage": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "gore-and-extreme": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "gothic-and-period-horror": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "home-invasion-and-survival": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "horror-comedy": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "horror-tv-series": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "psychological-horror": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "sci-fi-and-cosmic-horror": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "slashers": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "supernatural-and-hauntings": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "vampires-and-werewolves": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "zombies-and-undead": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -4133,6 +6605,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -4146,6 +6622,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -4187,6 +6667,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -4200,6 +6684,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -4241,6 +6729,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -4254,6 +6746,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -4295,6 +6791,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -4308,6 +6808,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -4349,6 +6853,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -4362,6 +6870,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -4403,6 +6915,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -4416,6 +6932,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -4457,6 +6977,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -4470,6 +6994,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -4511,6 +7039,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -4524,6 +7056,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -4565,6 +7101,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -4578,6 +7118,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -4619,6 +7163,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -4632,6 +7180,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -4673,6 +7225,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -4686,6 +7242,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -4727,6 +7287,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -4740,6 +7304,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -4781,6 +7349,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -4794,6 +7366,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -4835,6 +7411,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -4848,6 +7428,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -4889,6 +7473,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -4902,6 +7490,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -4943,6 +7535,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -4956,6 +7552,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -4997,6 +7597,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -5010,6 +7614,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -5051,6 +7659,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -5064,6 +7676,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -5105,6 +7721,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -5118,6 +7738,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -5159,6 +7783,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -5172,6 +7800,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -5213,6 +7845,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -5226,6 +7862,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -5267,6 +7907,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -5280,6 +7924,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -5321,6 +7969,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -5334,6 +7986,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -5375,6 +8031,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -5388,6 +8048,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -5429,6 +8093,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -5442,6 +8110,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -5483,6 +8155,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -5496,6 +8172,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -5537,6 +8217,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -5550,6 +8234,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -5591,6 +8279,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -5604,6 +8296,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -5645,6 +8341,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -5658,6 +8358,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -5699,6 +8403,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -5712,6 +8420,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -5753,6 +8465,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -5766,6 +8482,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -5807,6 +8527,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -5820,6 +8544,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -5861,6 +8589,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -5874,6 +8606,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -5915,6 +8651,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -5928,6 +8668,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -5969,6 +8713,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -5982,6 +8730,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -6023,6 +8775,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -6036,6 +8792,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -6077,6 +8837,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -6090,6 +8854,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -6131,6 +8899,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -6144,6 +8916,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -6185,6 +8961,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -6198,6 +8978,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -6239,6 +9023,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -6252,6 +9040,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -6293,6 +9085,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -6306,6 +9102,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -6347,6 +9147,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -6360,6 +9164,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -6401,6 +9209,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -6414,6 +9226,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -6455,6 +9271,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -6468,6 +9288,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -6509,6 +9333,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -6522,6 +9350,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -6563,6 +9395,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -6576,6 +9412,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -6617,6 +9457,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -6630,6 +9474,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -6671,6 +9519,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -6684,6 +9536,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -6725,6 +9581,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -6738,6 +9598,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -6779,6 +9643,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -6792,6 +9660,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -6833,6 +9705,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -6846,6 +9722,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -6887,6 +9767,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -6900,6 +9784,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -6941,6 +9829,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -6954,6 +9846,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -6995,6 +9891,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -7008,6 +9908,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -7049,6 +9953,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -7062,6 +9970,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -7103,6 +10015,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -7116,6 +10032,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -7157,6 +10077,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -7170,6 +10094,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -7211,6 +10139,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -7224,6 +10156,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -7265,6 +10201,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -7278,6 +10218,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -7319,6 +10263,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -7332,6 +10280,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -7373,6 +10325,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -7386,6 +10342,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -7427,6 +10387,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -7440,6 +10404,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -7481,6 +10449,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -7494,6 +10466,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -7535,6 +10511,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -7548,6 +10528,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -7589,6 +10573,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -7602,6 +10590,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -7645,6 +10637,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -7658,6 +10654,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -7699,6 +10699,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -7712,6 +10716,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -7753,6 +10761,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -7766,6 +10778,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -7807,6 +10823,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -7820,6 +10840,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -7861,6 +10885,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -7874,6 +10902,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -7915,6 +10947,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -7928,6 +10964,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -7971,6 +11011,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -7984,6 +11028,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -8025,6 +11073,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -8038,6 +11090,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -8079,6 +11135,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -8092,6 +11152,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -8133,6 +11197,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -8146,6 +11214,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -8187,6 +11259,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -8200,6 +11276,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -8241,6 +11321,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -8254,6 +11338,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -8295,6 +11383,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -8308,6 +11400,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -8349,6 +11445,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -8362,6 +11462,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -8403,6 +11507,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -8416,6 +11524,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -8457,6 +11569,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -8470,6 +11586,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -8513,6 +11633,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -8526,6 +11650,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -8567,6 +11695,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -8580,6 +11712,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -8621,6 +11757,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -8634,6 +11774,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -8675,6 +11819,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -8688,6 +11836,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -8729,6 +11881,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -8742,6 +11898,10 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
@@ -8783,6 +11943,10 @@
           "cover": "png",
           "hover": "gif"
         },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
         "concrete": {
           "cover": "png",
           "hover": "gif"
@@ -8796,6 +11960,2618 @@
           "hover": "gif"
         },
         "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      }
+    },
+    "settings-worlds": {
+      "ancient-worlds": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "desert-and-wasteland": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "high-school-and-college": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "jungle-and-islands": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "london": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "los-angeles": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "medieval-and-kingdoms": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "new-york-city": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "ocean-and-deep-sea": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "outer-space": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "paris": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "prison-and-lockdown": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "small-town": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "snow-and-frozen-wilds": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "tokyo": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "trains-and-planes": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "world-war-ii": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      }
+    },
+    "themes": {
+      "ai-and-robots": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "aliens-and-first-contact": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "assassins-and-hitmen": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "coming-of-age": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "courtroom-and-legal": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "cyberpunk-and-dystopia": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "disaster-and-catastrophe": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "espionage-and-spies": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "folk-and-cult-horror": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "found-footage": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "hauntings-and-possession": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "heists-and-cons": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "kaiju-and-giant-monsters": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "mafia-and-organized-crime": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "multiverse-and-parallel-worlds": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "political-and-conspiracy": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "post-apocalyptic": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "revenge-and-vigilantes": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "road-trips": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "slashers": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "survival": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "time-travel": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "vampires-and-werewolves": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "whodunit-and-murder-mystery": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "nocturne": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "obsidian-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "silver": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "titanium": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "tonal": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "v1": {
+          "cover": "png",
+          "hover": "gif"
+        }
+      },
+      "zombies-and-outbreaks": {
+        "alabaster": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "aurora": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "cinema": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "classic": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "concrete": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "echo": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ghost-v2": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "ivory": {
+          "cover": "png",
+          "hover": "gif"
+        },
+        "kaptain": {
           "cover": "png",
           "hover": "gif"
         },
